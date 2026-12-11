@@ -15,7 +15,7 @@ repos:
   # │ FMT - Formatters (modify files)                                         │
   # └─────────────────────────────────────────────────────────────────────────┘
   - repo: https://github.com/scop/pre-commit-shfmt
-    rev: v3.14.1-1
+    rev: v3.15.0-1
     hooks:
       - id: shfmt
         name: Format shell scripts
@@ -35,7 +35,7 @@ repos:
   # │ LINT - Linters (read-only checks)                                       │
   # └─────────────────────────────────────────────────────────────────────────┘
   - repo: https://github.com/koalaman/shellcheck-precommit
-    rev: v0.11.0
+    rev: v0.12.0
     hooks:
       - id: shellcheck
         name: Lint shell scripts
